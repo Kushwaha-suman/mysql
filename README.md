@@ -17,3 +17,7 @@ Clean, organized notes and practice queries for MySQL basics through CRUD.
 ## Week 1 Goal
 
 Learn how to create databases, create tables, insert data, query records, update data, and delete data with confidence.
+
+## Week 2 Goal
+
+Learn how to filter, sort, search, and summarize data using `WHERE`, `AND`, `OR`, `NOT`, `LIKE`, aggregate functions, `GROUP BY`, and `HAVING`.
