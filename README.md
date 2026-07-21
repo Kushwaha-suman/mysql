@@ -21,3 +21,11 @@ Learn how to create databases, create tables, insert data, query records, update
 ## Week 2 Goal
 
 Learn how to filter, sort, search, and summarize data using `WHERE`, `AND`, `OR`, `NOT`, `LIKE`, aggregate functions, `GROUP BY`, and `HAVING`.
+
+## Week 3 Goal
+
+Learn how to work with primary keys, foreign keys, relationships, and SQL joins, then apply them in library, shopping, and university-style mini projects.
+
+## Week 4 Goal
+
+Learn how to work with views, indexes, procedures, functions, triggers, transactions, subqueries, CTEs, window functions, and basic database design and optimization.
